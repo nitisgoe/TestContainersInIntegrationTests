@@ -4,7 +4,6 @@ A Spring Boot REST API for user management, demonstrating best practices in serv
 
 ## Features
 - User registration and retrieval endpoints
-- Spring Security with BCrypt password encoding
 - JPA/Hibernate for persistence (H2 in-memory database by default)
 - DTO and ModelMapper for data transfer
 - Exception handling and validation
